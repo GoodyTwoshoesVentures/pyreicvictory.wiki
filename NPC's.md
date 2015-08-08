@@ -1,6 +1,8 @@
 # NPC'S
 ## Alphabetical Order
 
+[[Librarian]]
+
 [[Rask]]
 
 [[Sanya]]
